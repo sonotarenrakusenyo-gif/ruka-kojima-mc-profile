@@ -251,6 +251,12 @@ def build_pdf():
     bullet_list(
         pdf,
         [
+            "FINAL FANTASY XIV FAN FESTIVAL 2026 in TOKYO / YOKERO",
+            "intra-mart LIVE 2026 REALIZE",
+            "InterBEE / SONY",
+            "大阪パナソニックコネクト展示会",
+            "IPF2026 / 中村化学工業",
+            "CareTEX / ビーブリッド",
             "危機管理産業展2025",
             "PACK2025 日立産機システムブース",
             "2025国際ロボット展／不二越様ブース",
