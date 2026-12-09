@@ -781,13 +781,10 @@ img { display: block; max-width: 100%; }
     padding-top: 0.5rem;
 }
 
-/* ---- Latest Works Card (dark) ---- */
+/* ---- Featured Works Card (light, matches other bento cards) ---- */
 .bento-latest {
     grid-area: latest;
     grid-row: 1 / 3;
-    background: var(--bg-dark);
-    color: var(--text-on-dark);
-    border: none;
     display: flex;
     flex-direction: column;
     padding: 1.75rem;
@@ -801,7 +798,7 @@ img { display: block; max-width: 100%; }
 .bento-latest h3 {
     font-family: var(--font-jp-display);
     font-size: 1.3rem;
-    color: var(--text-on-dark);
+    color: var(--text-primary);
     margin: 0.6rem 0 1rem;
     font-weight: 500;
 }
@@ -819,21 +816,21 @@ img { display: block; max-width: 100%; }
     align-items: center;
     font-size: 0.82rem;
     padding: 0.6rem 0;
-    border-bottom: 1px solid rgba(255,255,255,0.08);
-    color: var(--text-on-dark-muted);
+    border-bottom: 1px solid var(--border-soft);
+    color: var(--text-secondary);
 }
 
 .latest-list li:last-child { border-bottom: none; }
 
 .latest-date {
     font-family: var(--font-en-sans);
-    color: var(--text-on-dark);
+    color: var(--text-primary);
     letter-spacing: 1px;
     font-size: 0.72rem;
 }
 
 .latest-title {
-    color: var(--text-on-dark);
+    color: var(--text-primary);
     line-height: 1.5;
 }
 
@@ -842,9 +839,9 @@ img { display: block; max-width: 100%; }
     font-size: 0.6rem;
     letter-spacing: 1.5px;
     padding: 0.2rem 0.55rem;
-    border: 1px solid rgba(255,255,255,0.2);
+    border: 1px solid var(--border-soft);
     border-radius: 20px;
-    color: var(--text-on-dark-muted);
+    color: var(--text-secondary);
     text-transform: uppercase;
 }
 
@@ -899,7 +896,7 @@ img { display: block; max-width: 100%; }
         align-items: start;
         padding: 0.5rem 0;
         font-size: 0.8rem;
-        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        border-bottom: 1px solid var(--border-soft);
     }
 
     .latest-list li:nth-child(n+13) {
