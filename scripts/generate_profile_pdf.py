@@ -211,6 +211,7 @@ def build_pdf():
     bullet_list(
         pdf,
         [
+            "FINAL FANTASY XIV FAN FESTIVAL 2026 in TOKYO / YOKERO",
             "東京モーターショー SUZUKI",
             "東京モーターショー 豊田合成",
             "東京オートサロン Clarion",
@@ -251,7 +252,6 @@ def build_pdf():
     bullet_list(
         pdf,
         [
-            "FINAL FANTASY XIV FAN FESTIVAL 2026 in TOKYO / YOKERO",
             "intra-mart LIVE 2026 REALIZE",
             "InterBEE / SONY",
             "大阪パナソニックコネクト展示会",
